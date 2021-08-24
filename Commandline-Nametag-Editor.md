@@ -18,4 +18,4 @@ A comprehensive list of tags which can be used in `/ntm edit` and `/ntm create` 
 | `color:<color>` | The ***chat*** color code for the group. A full list can be found at [Color Code List](https://minecraft.tools/en/color-code.php).|
 | `permission:<node>` | A check is made literally with Bukkit to see if a player has this permission string. |
 
-If you have spent any time around the config you may notice that `player:<username>` is not here. That's because it is not the best practice to use and translation to the commandline editor is a little difficult. 
+If you have spent any time around the config you may notice that `player:<username>` is not here. That's because it is not the best practice to use and translation to the commandline editor is a little difficult. It may be done in a future update. 
