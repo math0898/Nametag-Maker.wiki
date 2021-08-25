@@ -13,10 +13,11 @@ A comprehensive list of tags which can be used in `/ntm edit` and `/ntm create` 
 | Tag | Description |
 | :---- | :---- |
 | `name:<name>` | Specifies the name of the group. Also can be used to change the name of an existing group. |
+| `color:<color>` | The ***chat*** color code for the group. A full list can be found at [Color Code List](https://minecraft.tools/en/color-code.php).|
+| `permission:<node>` | A check is made literally with Bukkit to see if a player has this permission string. If they do they get the tag. |
 | `prefix:"prefix"` | Text between the quotation marks will be set as the prefix of the group. |
 | `suffix:"suffix"` | Same as prefix just for the suffix of the group. |
-| `color:<color>` | The ***chat*** color code for the group. A full list can be found at [Color Code List](https://minecraft.tools/en/color-code.php).|
-| `permission:<node>` | A check is made literally with Bukkit to see if a player has this permission string. |
-| | |
+| `visible:<true/false>` | Are nametags visible above the player? |
+| `weight:<int>` | The priority of the tag. Higher weights will override lower weights |
 
 If you have spent any time around the `tags.yml` you may notice that `player:<username>` is not here. That's because it is not the best practice to use and translation to the commandline editor is a little difficult. It may be done in a future update. 
