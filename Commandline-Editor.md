@@ -6,6 +6,9 @@ New groups can be created using `/ntm create`. Chances are that's why you're her
 If you'd like to get a little fancier you can specify tags in the create command. Which are described bellow in **Tags**. An example for making the nametag I use on my server would be `/ntm create name:admin permission:ntm.admin prefix:"&8[&4A&8] " color:&a weight:10`. The ordering of the tags has no effect on the resulting group.
 
 ## Modifying an Existing Group
+Modifying an existing group functions very similarly to creating a new group from scratch. The difference is that you must specify the name of the group you wish to modify such as `/ntm edit admin` to modify the group named admin. This is so that for the next arguments you can select the `name:<name>` tag and rename existing groups. Say you want to rename admins to devs, `/ntm edit admin name:devs`. The edit command is fully functional with all the tags listed bellow. 
+
+Any new data passed in by this command will **always** override the current data being stored about the group. Make sure to only add tags for what you want to modify.
 
 ## Tags
 A comprehensive list of tags which can be used in `/ntm edit` and `/ntm create` follows.
